@@ -1,0 +1,15 @@
+{
+  "errors (status >= 400)": {
+    "rows": 63877,
+    "share_percent": 2.643
+  },
+  "heavy (size > p99)": {
+    "rows": 21559,
+    "share_percent": 0.892
+  },
+  "night POST (00:00-05:59)": {
+    "rows": 18879,
+    "share_percent": 0.781
+  },
+  "total_rows_after_cleaning": 2416545
+}
