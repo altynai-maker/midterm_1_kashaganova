@@ -14,10 +14,10 @@ Midterm 1 жобасы (ML/AI Engineering ĸурсы). Python, NumPy, Pandas, Ma
 
 Репозиторий құрылымы:
 .
-├── traffic_analyzer.ipynb      # негізгі notebook
-├── cleaned_logs_sample.csv     # тазартылған деректің 100 000 жолдық үлгісі
-├── cleaned_logs.csv.gz         # тазартылған деректің толық нұсқасы (gzip)
-├── summary.json                # сүзу нəтижелерінің қысқаша есебі └── README.md
+- traffic_analyzer.ipynb      # негізгі notebook
+- cleaned_logs_sample.csv     # тазартылған деректің 100 000 жолдық үлгісі
+- cleaned_logs.csv.gz         # тазартылған деректің толық нұсқасы (gzip)
+- summary.json                # сүзу нəтижелерінің қысқаша есебі └── README.md
 
 Ісĸе қосу (Google Colab):
 1.	traffic_analyzer.ipynb файлын Colab-қа жүĸтеңіз (File, Upload notebook).
