@@ -16,7 +16,7 @@ Midterm 1 жобасы (ML/AI Engineering ĸурсы). Python, NumPy, Pandas, Ma
 .
 - traffic_analyzer.ipynb      # негізгі notebook
 - cleaned_logs_sample.csv     # тазартылған деректің 100 000 жолдық үлгісі
-- cleaned_logs.csv.gz         # тазартылған деректің толық нұсқасы (gzip)
+- cleaned_logs.parquet         # тазартылған деректің толық нұсқасы (parquet)
 - summary.json                # сүзу нəтижелерінің қысқаша есебі
 - README.md
 
